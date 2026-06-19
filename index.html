@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+
+    <div class="continer">
+        <header>
+            <div class="head">
+
+                <div class="header_left">
+                    <img src="mars.png" alt="" width="175px" height="74px">
+                </div>
+                <div class="header_right">
+                    <h1>O'zb</h1>
+                </div>
+
+            </div>
+        </header>
+
+             <section>
+ 
+                <div class="box">
+                    <div class="box_top">
+                        <img src="mars.png" alt="mars logo" width="130px" height="30px">
+                        <div class="box_right">
+                            <h2 class="box_title">Offerta imzolash</h2>
+                        </div>
+                    </div>
+                    <div class="box_center">
+                               <h2>Spacega xush kelibsiz</h2>
+                               <div class="box_btn">
+                                <button class="btn">O'quvchiman</button>
+                                <button class="btn">Ota-Onaman</button>
+                                <input class="input" id="loginInput" type="text" placeholder="Modme Id or Rhone number">
+                                <div class="password-wrapper">
+                                      <input type="password" id="passwordInput" placeholder="Password">
+                                      <button type="button" id="eyeBtn" class="eye-btn" onclick="toogglePassword()" aria-label="Parolni korsatish">
+                                        <svg id="eyeIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" >
+                                            <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"></path>
+                                            <path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"></path>
+                                            <line x1="1" y1="1" x2="23" y2="23"></line>
+                                        </svg>
+                                      </button>
+                                </div>
+                               </div>
+                    </div>
+                    <h3>QR code orqali kirish</h3>
+                    <button type="button" id="submitBtn" onclick="handleSubmit()" disabled>Подтвердить</button>
+                </div>
+
+             </section>
+
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
